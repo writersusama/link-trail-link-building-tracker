@@ -95,7 +95,10 @@ Anyone can open the full app in read-only preview mode to see how it works befor
 Link Trail is private software. **Only Gmail addresses approved by the creator can use it.**
 
 - Explore the [live preview](https://linktrail.netlify.app/app) first, with no sign-up needed.
-- Then request access through the **Request access** button on [linktrail.netlify.app](https://linktrail.netlify.app/), or contact the creator on GitHub: [@writersusama](https://github.com/writersusama).
+- Then request access from the creator, **Mansura Akter Susama**:
+  - 📧 Email: [mansuraaktersusama@gmail.com](mailto:mansuraaktersusama@gmail.com?subject=Link%20Trail%20access%20request)
+  - 💼 LinkedIn: [linkedin.com/in/writersusama](https://www.linkedin.com/in/writersusama/)
+- Once your Gmail is approved, sign in with Google on [linktrail.netlify.app](https://linktrail.netlify.app/).
 
 ---
 
@@ -114,7 +117,7 @@ Look at the share of exact-match commercial anchors compared with branded, naked
 Yes. Each website has its own spend totals, and reports filter by website, placement type and any date range. Agencies can keep each client in a separate private workspace.
 
 **Is Link Trail free to use?**
-The live preview is free for everyone. Full use is limited to Gmail accounts approved by the creator, so contact her to request access.
+The live preview is free for everyone. Full use is limited to Gmail accounts approved by the creator, so email mansuraaktersusama@gmail.com or message her on LinkedIn to request access.
 
 ---
 
